@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bombay High Court Clerk Mock Test - Extreme Level</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {font-family: Arial, sans-serif; background:#f4f6f8; margin:0; padding:0;}
+header {background:#1f2937; color:white; padding:16px; text-align:center;}
+.container {max-width:900px; margin:20px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.1);} 
+h2 {border-bottom:2px solid #e5e7eb; padding-bottom:6px;}
+.question {margin:16px 0;}
+.options label {display:block; margin:6px 0; cursor:pointer;}
+button {background:#2563eb; color:white; border:none; padding:10px 16px; border-radius:6px; cursor:pointer; font-size:16px;}
+button:hover {background:#1d4ed8;}
+.score {font-size:20px; font-weight:bold; margin-top:20px;}
+footer {text-align:center; color:#6b7280; margin:20px 0;}
+</style>
+</head>
+<body>
+<header>
+<h1>Bombay High Court Clerk Mock Test</h1>
+<p style="font-size:14px; color:#d1d5db;">Created by Chetan Nikam</p>
+<p>EXTREME LEVEL | Concept + Trap Based Questions</p>
+</header>
+
+<div class="container">
+<form id="mockTest"></form>
+<button onclick="submitTest()">Submit Test</button>
+<div id="result" class="score"></div>
+</div>
+
+<script>
+
+// ===== EXTREME HARD QUESTIONS =====
+const questions = [
+
+// ===== MARATHI GRAMMAR (15) =====
+{subject:"Marathi", q:"'तो आला असता तर काम झाले असते' या वाक्यातील क्रियापदाचा प्रकार ओळखा", options:["विधिलिंग","आज्ञार्थी","संकेतार्थी","भावे"], answer:0},
+{subject:"Marathi", q:"'ज्ञान मिळवणे आवश्यक आहे' यात विधेय कोणते?", options:["ज्ञान","मिळवणे","आवश्यक आहे","नाही"], answer:2},
+{subject:"Marathi", q:"'नदीकाठी' कोणती विभक्ती?", options:["तृतीया","चतुर्थी","सप्तमी","षष्ठी"], answer:2},
+{subject:"Marathi", q:"'सुंदरपणा' कोणता शब्दप्रकार?", options:["भाववाचक","व्यक्तिवाचक","सामान्य","विशेष"], answer:0},
+{subject:"Marathi", q:"'घरात' कोणती विभक्ती?", options:["षष्ठी","सप्तमी","तृतीया","द्वितीया"], answer:1},
+{subject:"Marathi", q:"'जाणारा' हा शब्द कोणत्या प्रकारात?", options:["कृदंत","नाम","विशेषण","क्रियाविशेषण"], answer:0},
+{subject:"Marathi", q:"'अत्यंत' कोणते अव्यय?", options:["काल","प्रमाण","रीती","स्थळ"], answer:1},
+{subject:"Marathi", q:"'वाचनालय' कोणता समास?", options:["तत्पुरुष","बहुव्रीहि","द्वंद्व","अव्ययीभाव"], answer:0},
+{subject:"Marathi", q:"'तो घरी गेला नाही' नकारार्थी शब्द?", options:["तो","घरी","गेला","नाही"], answer:3},
+{subject:"Marathi", q:"'माझ्याकडून काम झाले' कोणता प्रयोग?", options:["कर्तरी","कर्मणी","भावे","संयुक्त"], answer:1},
+{subject:"Marathi", q:"'अभ्यास करून' यात 'करून' काय?", options:["कृदंत","क्रियाविशेषण","नाम","उभयान्वयी"], answer:1},
+{subject:"Marathi", q:"'जो येईल तो जिंकेल' संबंध?", options:["संबंधदर्शक","समुच्चय","उपपद","अव्यय"], answer:0},
+{subject:"Marathi", q:"'डोळा' हा कोणता शब्द?", options:["देशी","तत्सम","तद्भव","विदेशी"], answer:0},
+{subject:"Marathi", q:"'प्रामाणिकपणा' कोणता शब्दप्रकार?", options:["भाववाचक","नाम","क्रियापद","विशेषण"], answer:0},
+{subject:"Marathi", q:"'जगणे' कोणता प्रकार?", options:["भाववाचक नाम","क्रियापद","विशेषण","अव्यय"], answer:0},
+
+// ===== ENGLISH PASSAGE (5) =====
+{subject:"English", q:"Passage: 'Sun is the center of solar system. All planets revolve around it.' Main idea?", options:["Sun is hot","Solar system center","Planets are big","None"], answer:1},
+{subject:"English", q:"Planets revolve around?", options:["Moon","Earth","Sun","Stars"], answer:2},
+{subject:"English", q:"Tone of passage?", options:["Informative","Emotional","Negative","Funny"], answer:0},
+{subject:"English", q:"Synonym of revolve", options:["Move","Rotate","Stop","Jump"], answer:1},
+{subject:"English", q:"Opposite of center", options:["Middle","Edge","Core","Inside"], answer:1},
+
+// ===== GK (RIVERS, DAMS, GEO, SOLAR) (15) =====
+{subject:"GK", q:"Godavari river origin?", options:["Nashik","Pune","Satara","Kolhapur"], answer:0},
+{subject:"GK", q:"Krishna river origin?", options:["Mahabaleshwar","Nashik","Mumbai","Nagpur"], answer:0},
+{subject:"GK", q:"Koyna dam built year approx?", options:["1964","1950","1975","1985"], answer:0},
+{subject:"GK", q:"Jayakwadi dam on which river?", options:["Godavari","Krishna","Tapi","Narmada"], answer:0},
+{subject:"GK", q:"Longest river in Maharashtra?", options:["Godavari","Krishna","Tapi","Wardha"], answer:0},
+{subject:"GK", q:"Capital of Maharashtra?", options:["Pune","Mumbai","Nagpur","Nashik"], answer:1},
+{subject:"GK", q:"Western Ghats also called?", options:["Sahyadri","Aravali","Nilgiri","Vindhya"], answer:0},
+{subject:"GK", q:"Which planet is closest to Sun?", options:["Mercury","Venus","Earth","Mars"], answer:0},
+{subject:"GK", q:"Largest planet?", options:["Earth","Mars","Jupiter","Saturn"], answer:2},
+{subject:"GK", q:"Earth is ___ planet from Sun", options:["2nd","3rd","4th","5th"], answer:1},
+{subject:"GK", q:"Tapi river flows into?", options:["Arabian Sea","Bay of Bengal","Indian Ocean","None"], answer:0},
+{subject:"GK", q:"Khadakwasla dam near?", options:["Pune","Nashik","Nagpur","Aurangabad"], answer:0},
+{subject:"GK", q:"Solar system center?", options:["Earth","Sun","Moon","Mars"], answer:1},
+{subject:"GK", q:"Maharashtra district count approx?", options:["30","36","40","28"], answer:1},
+{subject:"GK", q:"Nagpur known for?", options:["Cotton","Oranges","Coal","Tea"], answer:1},
+
+// ===== REASONING (15) =====
+{subject:"Reasoning", q:"A brother of B, B sister of C. A is?", options:["Brother","Sister","Cousin","Father"], answer:0},
+{subject:"Reasoning", q:"10m N,5m E,10m S?", options:["5m East","5m West","Same","10m East"], answer:0},
+{subject:"Reasoning", q:"Series 2,6,12,20?", options:["28","30","32","36"], answer:0},
+{subject:"Reasoning", q:"Odd: Circle,Triangle,Square,Cylinder", options:["Circle","Triangle","Square","Cylinder"], answer:3},
+{subject:"Reasoning", q:"Coding CAT=DBU DOG?", options:["EPH","EOG","EOH","EPI"], answer:0},
+{subject:"Reasoning", q:"AZ,BY,CX?", options:["DW","EV","DU","CW"], answer:0},
+{subject:"Reasoning", q:"3,9,27?", options:["81","72","90","100"], answer:0},
+{subject:"Reasoning", q:"Mirror 3:30?", options:["8:30","9:30","6:30","7:30"], answer:0},
+{subject:"Reasoning", q:"Squares chessboard?", options:["64","204","100","196"], answer:1},
+{subject:"Reasoning", q:"Direction East→?", options:["North","South","West","East"], answer:2},
+{subject:"Reasoning", q:"Odd pair", options:["3:9","4:16","5:25","6:30"], answer:3},
+{subject:"Reasoning", q:"Alphabet A,D,I,P?", options:["X","Y","Z","W"], answer:0},
+{subject:"Reasoning", q:"Blood relation", options:["A","B","C","D"], answer:2},
+{subject:"Reasoning", q:"Statement conclusion", options:["I","II","Both","None"], answer:2},
+{subject:"Reasoning", q:"Odd number", options:["121","144","169","196"], answer:0},
+
+// ===== MATH (15) =====
+{subject:"Math", q:"Deposit 1000 at 10% SI 2yr?", options:["200","150","100","250"], answer:0},
+{subject:"Math", q:"Compound interest formula?", options:["P(1+r)^n","PRT","P+R","P-R"], answer:0},
+{subject:"Math", q:"Train 200m in 10s speed?", options:["72","54","60","48"], answer:0},
+{subject:"Math", q:"A=10d B=15d together?", options:["5","6","7","8"], answer:1},
+{subject:"Math", q:"Probability head?", options:["0","1","1/2","2"], answer:2},
+{subject:"Math", q:"Ratio 3:4 and 8:9 find x:z", options:["2:3","1:3","3:2","4:3"], answer:0},
+{subject:"Math", q:"Area rectangle?", options:["l+b","lb","2l","l/b"], answer:1},
+{subject:"Math", q:"Time=Distance/?", options:["Speed","Force","Work","Power"], answer:0},
+{subject:"Math", q:"Family: Father's son = ?", options:["Brother","Self","Uncle","Cousin"], answer:1},
+{subject:"Math", q:"Discount formula?", options:["MP-SP","SP-MP","CP-SP","MP+SP"], answer:0},
+{subject:"Math", q:"LCM 12,18", options:["36","72","18","24"], answer:0},
+{subject:"Math", q:"Avg first 10 numbers", options:["4.5","5","5.5","6"], answer:2},
+{subject:"Math", q:"Boat downstream", options:["u+v","u-v","uv","u/v"], answer:0},
+{subject:"Math", q:"sinθ+cosθ=√2", options:["45","30","60","90"], answer:0},
+{subject:"Math", q:"lim sinx/x", options:["0","1","∞","-1"], answer:1},
+
+// ===== COMPUTER (10) =====
+{subject:"Computer", q:"Father of modern computer?", options:["Charles Babbage","Newton","Einstein","Alan Turing"], answer:0},
+{subject:"Computer", q:"Hybrid computer?", options:["Analog+Digital","Only digital","Only analog","None"], answer:0},
+{subject:"Computer", q:"HTML full form?", options:["HyperText Markup Language","HighText","HyperTool","None"], answer:0},
+{subject:"Computer", q:"CPU full form?", options:["Central Processing Unit","Control Unit","Computer Unit","None"], answer:0},
+{subject:"Computer", q:"Language for web?", options:["HTML","C","Java","Python"], answer:0},
+{subject:"Computer", q:"RAM type?", options:["Volatile","Permanent","Slow","None"], answer:0},
+{subject:"Computer", q:"Email protocol?", options:["SMTP","FTP","HTTP","TCP"], answer:0},
+{subject:"Computer", q:"Binary of 5?", options:["101","110","111","100"], answer:0},
+{subject:"Computer", q:"OS example", options:["Linux","Word","Chrome","Excel"], answer:0},
+{subject:"Computer", q:"Firewall use", options:["Security","Speed","Storage","Backup"], answer:0}
+
+];
+
+// RENDER
+const form = document.getElementById("mockTest");
+questions.forEach((item,index)=>{
+  const div=document.createElement("div");
+  div.className="question";
+  div.innerHTML=`
+    <h2>Q${index+1}. (${item.subject})</h2>
+    <p>${item.q}</p>
+    <div class="options">
+      ${item.options.map((opt,i)=>`
+        <label>
+          <input type="radio" name="q${index}" value="${i}" /> ${opt}
+        </label>`).join("")}
+    </div>
+  `;
+  form.appendChild(div);
+});
+
+function submitTest(){
+  let score=0;
+  questions.forEach((item,index)=>{
+    const selected=document.querySelector(`input[name='q${index}']:checked`);
+    if(selected && parseInt(selected.value)===item.answer){score++;}
+  });
+  document.getElementById("result").innerText=`Your Score: ${score} / ${questions.length}`;
+}
+
+</script>
+<footer>
+<p>© 2026 All Rights Reserved | Created by Chetan Nikam</p>
+<p style="font-size:12px;">Unauthorized copying, reproduction or distribution is strictly prohibited.</p>
+</footer>
+</body>
+</html>
